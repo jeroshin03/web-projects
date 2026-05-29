@@ -1,0 +1,1294 @@
+.sec {
+  padding: 0 5vw 0 5vw;
+}
+
+.headerdiv {
+  background-color: #040e26;
+  padding: 1vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-around;
+}
+
+.headerpi {
+  display: flex;
+  gap: 5vw;
+}
+
+.htele {
+  display: flex;
+  i {
+    align-self: center;
+    font-size: 25px;
+    color: orangered;
+  }
+  p {
+    color: grey;
+  }
+}
+
+.hicons {
+  align-content: center;
+  font-size: 25px;
+  color: orangered;
+}
+
+.inquire {
+  align-self: center;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bolder;
+  background-color: orangered;
+  color: white;
+  cursor: pointer;
+}
+
+.detailsdiv {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 4vw;
+}
+
+.fa-cable-car {
+  align-items: center;
+  color: white;
+  background-color: orangered;
+  padding-top: 9px;
+  font-size: 40px;
+}
+
+.cpy {
+  display: flex;
+  margin-left: 5px;
+}
+
+.cpy p {
+  margin: 0 10px 10px 10px;
+  font-size: x-small;
+  color: orangered;
+  font-weight: bold;
+}
+
+.cpy h2 {
+  margin: 5px;
+  margin-left: 10px;
+  margin-bottom: 0;
+  font-weight: bolder;
+}
+
+.call {
+  display: flex;
+}
+
+.freecall {
+  font-weight: bold;
+  font-size: smaller;
+  margin: 5px;
+}
+
+.freecall1 {
+  color: orangered;
+}
+
+.callus {
+  font-size: small;
+  color: gray;
+  margin: 5px;
+}
+
+.loc {
+  display: flex;
+}
+
+.ourloc {
+  font-size: smaller;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.ourloc1 {
+  font-size: small;
+  color: gray;
+  margin: 5px;
+}
+
+.fa-map {
+  padding-top: 9px;
+  margin-right: 5px;
+  font-size: 34px;
+  color: white;
+  background-color: orangered;
+}
+
+.fa-location-arrow {
+  padding-top: 9px;
+  margin-right: 5px;
+  font-size: 34px;
+  color: white;
+  background-color: orangered;
+}
+
+.engimg {
+  width: 100%;
+  min-height: 100vh;
+  object-fit: cover;
+}
+
+.navflx {
+  position: absolute;
+  top: -2%;
+  left: 8%;
+  width: 85%;
+  background-color: #040e26;
+}
+
+.nav {
+  padding: 20px;
+  color: white;
+  font-weight: bold;
+  font-size: large;
+  text-decoration: none;
+}
+
+.nav:hover {
+  background-color: orangered;
+}
+
+.inquirdiv {
+  display: flex;
+}
+
+.inquir {
+  margin: 10px 20px 10px 10px;
+  border: none;
+  font-weight: bolder;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: white;
+  cursor: pointer;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  width: 45%;
+  position: absolute;
+  top: 18%;
+  right: 20%;
+  color: white;
+}
+
+.intro h1 {
+  font-weight: bolder;
+  font-size: xxx-large;
+  font-family: "Times New Roman", Times, serif;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.intro p {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  font-size: large;
+  line-height: 25px;
+}
+
+.our {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  background-color: orangered;
+  color: white;
+  cursor: pointer;
+}
+
+.quotes {
+  padding: 10px;
+  margin: 5px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+
+.blorbx {
+  display: flex;
+  margin: -100px 75px 0 75px;
+}
+
+.bl1bx {
+  display: flex;
+  background-color: #040e26;
+  padding: 20px;
+}
+
+.orbx {
+  display: flex;
+  background-color: orangered;
+  padding: 20px;
+}
+
+.bl2bx {
+  display: flex;
+  background-color: #040e26;
+  padding: 20px;
+}
+
+.blorbx h1 {
+  color: white;
+  margin: 10px 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.blorbx p {
+  color: white;
+  margin-top: 0px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-size: larger;
+  font-family: "Poppins", sans-serif;
+  line-height: 40px;
+}
+
+.blorbx i {
+  padding-top: 50px;
+  margin: 15px;
+  font-size: 50px;
+  color: white;
+  background-color: #040e26;
+}
+
+.welcome {
+  display: flex;
+  padding-top: 10vw;
+}
+
+.fa-file-contract {
+  position: absolute;
+  top: 50%;
+  left: calc(97% - 30px);
+  color: white;
+  background-color: orangered;
+  height: 85px;
+  padding: 35px 15px 0 15px;
+  font-size: xxx-large;
+}
+
+.welimg {
+  flex: 1;
+  position: relative;
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.weltext {
+  flex: 1;
+  align-content: center;
+  padding-left: 7vw;
+}
+
+.welcometo {
+  p {
+    color: orangered;
+    font-weight: 600;
+  }
+  h1 {
+    margin: 0px;
+    font-size: xxx-large;
+  }
+}
+
+.welbus {
+  display: flex;
+  i {
+    font-size: 50px;
+    margin-top: 20px;
+    color: orangered;
+  }
+  p {
+    font-size: x-large;
+    padding-left: 20px;
+    margin-bottom: 0;
+  }
+}
+
+.welfar {
+  font-size: large;
+  color: gray;
+  line-height: 40px;
+}
+
+.welplan {
+  display: flex;
+}
+
+.welplan1 {
+  position: relative;
+  width: 200px;
+  img {
+    width: 200px;
+  }
+  i {
+    position: absolute;
+    top: 35%;
+    left: 35%;
+    color: orangered;
+    font-size: 35px;
+  }
+}
+
+.welplan1v {
+  font-size: large;
+  margin-top: 30px;
+  padding-left: 20px;
+}
+
+.qualitymaindiv {
+  display: flex;
+  position: relative;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10vw;
+  img {
+    width: 100%;
+    min-height: 100vh;
+    object-fit: cover;
+  }
+}
+
+.qualitydiv {
+  position: absolute;
+  color: white;
+  text-align: center;
+  h1 {
+    margin: 0px;
+  }
+
+  p {
+    font-size: larger;
+  }
+}
+
+.quotes2 {
+  padding: 15px;
+  margin: 5px;
+  align-items: center;
+  width: fit-content;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  background-color: orangered;
+  color: white;
+  cursor: pointer;
+}
+
+.ourservicesdiv {
+  text-align: center;
+  padding: 50px 0px 50px 0px;
+}
+
+.ourservicesdiv p {
+  margin: 0px;
+  color: orangered;
+}
+
+.ourservicesdiv h1 {
+  margin: 5px;
+}
+
+.offerservices {
+  display: flex;
+  gap: 25px;
+  padding-bottom: 100px;
+  justify-content: center;
+}
+
+.workdiv {
+  text-align: center;
+  background-color: whitesmoke;
+  position: relative;
+  i {
+    position: absolute;
+    color: orangered;
+    background-color: white;
+    font-size: 70px;
+    top: 41%;
+    right: calc(50% - 50px);
+    border-radius: 50%;
+    width: 100px;
+    height: 90px;
+    padding-top: 10px;
+  }
+}
+
+.workdiv:hover {
+  i {
+    transition: all 0.2s ease-in-out;
+    background-color: orangered;
+    color: white;
+  }
+  .readbtn {
+    transition: all 0.2s ease-in-out;
+    background-color: orangered;
+  }
+}
+
+.workdiv p {
+  padding: 10px 10px 20px 10px;
+  font-size: large;
+  color: gray;
+  line-height: 25px;
+}
+
+.workimg {
+  height: 250px;
+  width: 100%;
+  padding-bottom: 60px;
+}
+
+.readbtn {
+  width: 70%;
+  border: none;
+  color: white;
+  font-weight: 600;
+  background-color: #040e26;
+  padding: 15px 0 15px 0;
+  border-radius: 5px;
+  position: absolute;
+  bottom: -20px;
+  left: calc(50% - 35%);
+  cursor: pointer;
+}
+
+.acompanydiv {
+  display: flex;
+  padding-bottom: 100px;
+}
+
+.companydetails {
+  flex: 1;
+}
+
+.companydetailsstyle {
+  background-color: #040e26;
+  padding: 7vw;
+}
+
+.companynamep {
+  color: orangered;
+  font-size: small;
+  font-weight: bold;
+}
+
+.bestcompanyp {
+  font-size: xxx-large;
+  color: white;
+  margin: 0;
+}
+
+.far1cmp {
+  font-size: large;
+  color: orangered;
+  line-height: 25px;
+}
+
+.far2cmp {
+  font-size: large;
+  color: white;
+  line-height: 25px;
+}
+
+.projectscompleted {
+  flex: 1;
+  position: relative;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.nbox {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  width: 50%;
+  top: 20%;
+  gap: 5px;
+}
+
+.orprjbx {
+  display: flex;
+  background-color: orangered;
+  i {
+    font-size: 50px;
+    align-self: center;
+    color: white;
+    padding: 2vw;
+  }
+}
+
+.ntext {
+  padding: 2vw 0;
+}
+
+.orprjp1 {
+  font-size: xx-large;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+}
+
+.orprjp2 {
+  font-size: small;
+  font-weight: bold;
+  color: whitesmoke;
+}
+
+.wtprjbx {
+  display: flex;
+  background-color: white;
+  i {
+    font-size: 50px;
+    color: orangered;
+    align-self: center;
+    padding: 2vw;
+  }
+}
+
+.wtprjp1 {
+  font-size: xx-large;
+  font-weight: bold;
+  color: black;
+  margin: 0;
+}
+
+.wtprjp2 {
+  font-size: small;
+  font-weight: bold;
+  color: gray;
+}
+
+.projectheaderdiv {
+  text-align: center;
+  padding-bottom: 100px;
+  p {
+    color: orangered;
+    font-size: small;
+    font-weight: bold;
+  }
+  h1 {
+    font-size: xxx-large;
+    font-weight: bold;
+    color: black;
+    margin: 0;
+  }
+}
+
+.projectparentdiv {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 100px;
+}
+
+.projectdiv {
+  display: flex;
+  gap: 2%;
+  padding: 5vw;
+  justify-content: space-around;
+}
+
+.projectchilddiv {
+  flex: 1;
+  margin-bottom: 70px;
+  position: relative;
+  img {
+    width: 100%;
+  }
+}
+
+.buildingdiv {
+  width: 80%;
+  padding: 5%;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0px 2px 10px -5px;
+  box-sizing: border-box;
+  position: absolute;
+  left: calc(50% - 40%);
+  top: 64%;
+}
+
+.plus {
+  position: absolute;
+  top: 20%;
+  left: calc(50% - 10%);
+  width: 20%;
+  height: 25%;
+  background-color: transparent;
+  font-size: x-large;
+  color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.projectchilddiv:hover {
+  .buildingdiv {
+    transition: all 0.2s ease-in-out;
+    background-color: orangered;
+    color: white;
+    .buildingp {
+      background-color: orangered;
+      color: white;
+    }
+    .buildingp2 {
+      color: white;
+    }
+    .fa-location-dot {
+      color: white;
+    }
+  }
+  .plus {
+    transition: all 0.2s ease-in-out;
+    color: white;
+    background-color: orangered;
+  }
+}
+
+.buildingp {
+  margin: 0;
+  color: orangered;
+  background-color: whitesmoke;
+  font-size: medium;
+  font-weight: bold;
+  width: fit-content;
+  padding: 10px;
+}
+
+.buildingp2 {
+  color: gray;
+}
+
+.buildingp3 {
+  font-weight: bold;
+}
+
+.fa-location-dot {
+  font-size: 15px;
+  background-color: transparent;
+  color: orangered;
+}
+
+.testimonialsdiv {
+  display: flex;
+  padding-bottom: 100px;
+}
+
+.readtestdiv {
+  flex: 1;
+}
+
+.readtest {
+  background-color: orangered;
+  padding: 7vw;
+}
+
+.readtestp1 {
+  color: white;
+  font-size: small;
+  font-weight: bold;
+}
+
+.readtestp2 {
+  font-size: xxx-large;
+  font-weight: bold;
+  color: white;
+  margin: 0;
+}
+
+.guestdiv {
+  flex: 1;
+  background-color: #040e26;
+  display: flex;
+}
+
+.guesticon {
+  align-content: center;
+  padding: 7vh;
+  img {
+    border-radius: 50%;
+    height: 100px;
+    width: 100px;
+  }
+}
+
+.guesttext {
+  width: 60%;
+  padding-top: 7vw;
+  h3 {
+    color: white;
+  }
+}
+
+.guestfar {
+  font-size: large;
+  color: gray;
+  line-height: 35px;
+}
+
+.guesttextp {
+  color: orangered;
+}
+
+.ourblogdiv {
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+.ourblogp1 {
+  color: orangered;
+  font-size: small;
+  font-weight: bold;
+}
+
+.ourblogp2 {
+  font-size: xxx-large;
+  font-weight: bold;
+  color: black;
+  margin: 0;
+}
+
+.blogdiv {
+  display: flex;
+  padding-bottom: 100px;
+  gap: 20px;
+}
+
+.blogimgdiv {
+  position: relative;
+}
+
+.blogdiv1 {
+  width: 32%;
+}
+
+.blogimg {
+  width: 100%;
+  height: 90vh;
+  object-fit: cover;
+}
+
+.blogtext {
+  width: fit-content;
+  background-color: orangered;
+  padding: 5px;
+  position: absolute;
+  left: calc(50% - 118.68px);
+  bottom: calc(0% + 4px);
+  a {
+    text-decoration: none;
+    color: white;
+  }
+  i {
+    margin-left: 5px;
+  }
+}
+
+.blogfont {
+  text-decoration: none;
+  color: #040e26;
+  font-size: x-large;
+}
+
+.bestsolndiv {
+  width: 80%;
+  padding: 2vw;
+  h3 {
+    margin-top: 0;
+  }
+}
+
+.readblog {
+  width: 40%;
+  border: 1px solid white;
+  color: white;
+  font-weight: 600;
+  background-color: #040e26;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.readblog:hover {
+  transition: 0.3s;
+  background-color: white;
+  color: #040e26;
+  font-weight: 600;
+  border: 1px solid #040e26;
+}
+
+.footerdiv {
+  display: flex;
+  background-color: #040e26;
+  padding: 7vw;
+  gap: 30px;
+}
+
+.footerdiv2 {
+  display: flex;
+  flex: 1;
+  gap: 30px;
+}
+
+.aboutdiv {
+  flex: 1;
+  h3 {
+    color: white;
+  }
+  p {
+    font-size: large;
+    color: gray;
+    line-height: 30px;
+    margin-top: 25px;
+  }
+}
+
+.footeric {
+  color: white;
+  font-size: xx-large;
+  margin-top: 25px;
+}
+
+.linkdiv {
+  flex: 1;
+  h3 {
+    color: white;
+  }
+}
+
+.listflx {
+  display: flex;
+}
+
+.servicesdiv {
+  flex: 1;
+  h3 {
+    color: white;
+  }
+}
+
+.servicesul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.linklist {
+  text-decoration: none;
+  color: gray;
+  font-size: large;
+  line-height: 40px;
+}
+
+.linkul {
+  list-style: none;
+  margin: 0;
+  flex: 1;
+  padding: 0;
+}
+
+.havediv {
+  flex: 1;
+  h3 {
+    color: white;
+  }
+  p {
+    font-size: large;
+    color: gray;
+    line-height: 25px;
+  }
+}
+
+.crdiv {
+  display: flex;
+  width: 100%;
+  color: white;
+}
+
+.crtext {
+  flex: 1;
+  background-color: orangered;
+  text-align: center;
+  p {
+    font-size: large;
+    line-height: 25px;
+    margin-top: 6%;
+  }
+}
+
+.crblue {
+  flex: 1;
+  background-color: #040e26;
+}
+
+@media (max-width: 1280px) {
+  .footerdiv {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1180px) {
+  .welplan {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 1150px) {
+  .blorbx {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 991px) {
+  .nav {
+    display: none;
+  }
+  .blorbx {
+    flex-direction: column;
+    margin: -5px 50px 0 50px;
+    i {
+      padding-top: 25px;
+    }
+    h1 {
+      margin: 10px 0 10px 0;
+      font-size: large;
+    }
+    p {
+      font-size: small;
+    }
+  }
+  .bl1bx {
+    padding: 30px;
+  }
+  .orbx {
+    padding: 30px;
+  }
+  .bl2bx {
+    padding: 30px;
+  }
+  .offerservices {
+    flex-direction: column;
+    align-items: center;
+    gap: 10vw;
+  }
+  .projectparentdiv {
+    padding-bottom: 0;
+  }
+  .projectdiv {
+    flex-direction: column;
+    align-items: center;
+  }
+  .projectchilddiv {
+    width: 90%;
+    margin-bottom: 150px;
+  }
+  .plus {
+    height: 25%;
+    width: 20%;
+    top: 35%;
+    left: calc(50% - 10%);
+  }
+  .buildingdiv {
+    text-align: center;
+    top: 87%;
+  }
+  .testimonialsdiv {
+    flex-direction: column;
+    padding: 7vw;
+  }
+  .blogdiv {
+    flex-direction: column;
+    align-items: center;
+  }
+  .blogdiv1 {
+    width: 70%;
+  }
+  .blogimg {
+    height: 350px;
+  }
+  .bestsolndiv {
+    padding: 5vw;
+  }
+}
+
+@media (max-width: 855px) {
+  .intro {
+    right: 10%;
+    width: 55%;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .headerpi {
+    justify-content: space-evenly;
+    gap: 0;
+  }
+
+  .detailsdiv {
+    flex-direction: column;
+    align-items: start;
+    padding-left: 15%;
+  }
+  .cpy {
+    margin: 10px;
+    h2 {
+      font-size: large;
+      margin: 0 0 0 5px;
+    }
+  }
+  .call {
+    margin: 10px;
+  }
+  .freecall {
+    margin: 0 5px 0 5px;
+  }
+  .callus {
+    margin: 0 5px 0 5px;
+  }
+  .loc {
+    margin: 10px 10px 20px 10px;
+  }
+  .ourloc {
+    margin: 0 5px 0 5px;
+  }
+  .ourloc1 {
+    margin: 0 5px 0 5px;
+  }
+  .nav {
+    font-size: medium;
+  }
+  .inquir {
+    padding: 5px;
+    margin: 5px;
+  }
+
+  .workdiv {
+    margin-bottom: 50px;
+    width: 80%;
+  }
+
+  .blorbx {
+    flex-direction: column;
+    margin: -5px 50px 0 50px;
+    i {
+      padding-top: 25px;
+    }
+    h1 {
+      margin: 10px 0 10px 0;
+      font-size: large;
+    }
+    p {
+      font-size: small;
+    }
+  }
+  .bl1bx {
+    padding: 10px;
+  }
+  .orbx {
+    padding: 10px;
+  }
+  .bl2bx {
+    padding: 10px;
+  }
+  .welcome {
+    flex-direction: column;
+  }
+  .weltext {
+    padding-top: 30px;
+  }
+  .fa-file-contract {
+    top: calc(100% - 31.5px);
+    left: calc(50% - 20px);
+    height: 48px;
+    padding: 15px 5px 0 5px;
+    font-size: xx-large;
+  }
+  .welimg {
+    display: flex;
+    justify-content: center;
+    img {
+      width: 50%;
+    }
+  }
+  .welbus {
+    p {
+      font-size: large;
+    }
+  }
+  .welplan {
+    flex-direction: row;
+  }
+  .acompanydiv {
+    flex-direction: column;
+  }
+
+  .qualitymaindiv {
+    padding-top: 5vw;
+  }
+  .blogtext {
+    left: 5%;
+  }
+  .footerdiv2 {
+    flex-direction: column;
+  }
+
+  .crdiv {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 667px) {
+  /* .intro {
+    h1 {
+      font-size: xx-large;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: medium;
+      margin-bottom: 10px;
+    }
+  }
+  .our {
+    padding: 5px;
+    font-size: 10px;
+  }
+  .quotes {
+    padding: 5px;
+    font-size: 10px;
+  } */
+}
+
+@media (max-width: 560px) {
+  .intro {
+    width: 70%;
+  }
+}
+
+@media (max-width: 500px) {
+  .headerpi {
+    flex-direction: column;
+    align-items: center;
+    padding: 1vw;
+  }
+  .detailsdiv {
+    padding: 7vw;
+  }
+  .inquire {
+    width: 100%;
+  }
+  .intro {
+    top: 10%;
+    h1 {
+      font-size: xx-large;
+      margin-bottom: 5px;
+    }
+    p {
+      font-size: medium;
+      margin-bottom: 5px;
+    }
+  }
+  .fa-file-contract {
+    font-size: x-large;
+    height: 35px;
+    padding: 10px 5px 0 5px;
+    top: calc(100% - 22.5px);
+  }
+  .welcometo {
+    h1 {
+      font-size: xx-large;
+    }
+  }
+  .bestcompanyp {
+    font-size: xx-large;
+  }
+  .nbox {
+    top: 0;
+    width: 100%;
+    gap: 0;
+  }
+  .projectchilddiv {
+    margin-bottom: 200px;
+  }
+  .buildingdiv {
+    padding: 4%;
+    left: calc(50% - 40%);
+  }
+  .guestdiv {
+    flex-direction: column;
+  }
+  .guesticon {
+    padding: 4vw;
+    align-self: center;
+  }
+  .guesttext {
+    padding: 10vw;
+    width: 80%;
+  }
+  .blogtext {
+    font-size: x-small;
+  }
+  .readblog {
+    width: 80%;
+  }
+}
+
+@media (max-width: 400px) {
+  .bl1bx {
+    flex-direction: column;
+    i {
+      align-self: center;
+      padding: 0;
+    }
+  }
+  .orbx {
+    flex-direction: column;
+    i {
+      align-self: center;
+      padding: 0;
+    }
+  }
+  .bl2bx {
+    flex-direction: column;
+    i {
+      align-self: center;
+      padding: 0;
+    }
+  }
+  .welplan {
+    flex-direction: column;
+  }
+  .welplan1 {
+    align-self: center;
+  }
+}
+
+body {
+  margin: 0px;
+}
